@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" role="img" aria-label="Business questions and answers">
+  <rect width="28" height="28" rx="8" fill="#0058A3"/>
+  <g stroke="#FFFFFF" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 7.2h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8.2L9 23v-3.8H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z"/>
+  </g>
+  <text x="14" y="17.3" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">?</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" role="img" aria-label="Data quality and method">
+  <rect width="28" height="28" rx="8" fill="#0058A3"/>
+  <g stroke="#FFFFFF" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 4.6l7 2.9v6.1c0 5-3 7.9-7 8.9-4-1-7-3.9-7-8.9V7.5z"/>
+    <polyline points="10.6,14.1 13,16.5 17.8,11"/>
+  </g>
+</svg>

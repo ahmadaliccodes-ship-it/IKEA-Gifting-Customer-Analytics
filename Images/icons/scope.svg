@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" role="img" aria-label="Scope and sources reviewed">
+  <rect width="28" height="28" rx="8" fill="#0058A3"/>
+  <g stroke="#FFFFFF" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12.2" cy="12.2" r="6"/>
+    <line x1="16.6" y1="16.6" x2="22.2" y2="22.2"/>
+  </g>
+</svg>

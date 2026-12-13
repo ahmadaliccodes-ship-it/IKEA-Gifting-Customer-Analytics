@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" role="img" aria-label="Repository structure">
+  <rect width="28" height="28" rx="8" fill="#0058A3"/>
+  <g stroke="#FFFFFF" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.5 9.3a1.8 1.8 0 0 1 1.8-1.8h3.6l1.8 1.8h8a1.8 1.8 0 0 1 1.8 1.8v8.6a1.8 1.8 0 0 1-1.8 1.8H7.3a1.8 1.8 0 0 1-1.8-1.8z"/>
+  </g>
+</svg>

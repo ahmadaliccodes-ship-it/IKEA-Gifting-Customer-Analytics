@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" role="img" aria-label="Final conclusion">
+  <rect width="28" height="28" rx="8" fill="#0058A3"/>
+  <g stroke="#FFFFFF" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="8" y1="23" x2="8" y2="5.5"/>
+    <path d="M8 6.5h11.5l-3.2 4.2 3.2 4.2H8z"/>
+  </g>
+</svg>
